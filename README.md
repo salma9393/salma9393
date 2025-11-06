@@ -1,4 +1,3 @@
-## Hi there 👋
 Hi, I’m Shaik Salma
 
 I’m a passionate Python Full Stack Developer and an MCA graduate with a strong foundation in both frontend and backend development. I enjoy building dynamic, user-friendly web applications and writing clean, efficient code that solves real-world problems.
